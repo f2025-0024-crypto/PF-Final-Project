@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+int main(){
+    float percentage;
+    cout<<"Enter your percentage(0-100): ";
+    cin>>percentage;
+    if(percentage>=85.00&&percentage<=100)
+    cout<<"Grade:A";
+    else if(percentage>=81.50&&percentage<=84.99)
+    cout<<"Grade:A-";
+    else if(percentage>=78.00&&percentage<=81.49)
+    cout<<"Grade:B+";
+    else if(percentage>=74.50&&percentage<=77.99)
+    cout<<"Grade:B";
+    else if(percentage>=71.00&&percentage<=74.49)
+    cout<<"Grade:B-";
+    else if(percentage>=67.50&&percentage<=70.99)
+    cout<<"Grade:C+";
+    else if(percentage>=64.00&&percentage<=67.49)
+    cout<<"Grade:C";
+    else if(percentage>=60.50&&percentage<=63.99)
+    cout<<"Grade:C-";
+    else if(percentage>=57.00&&percentage<=60.49)
+    cout<<"Grade:D+";
+    else if(percentage>=50.00&&percentage<=56.99)
+    cout<<"Grade:D";
+    else
+    cout<<"Grade:F";
+    
+}
