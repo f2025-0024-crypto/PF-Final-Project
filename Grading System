@@ -26,5 +26,5 @@ int main(){
     cout<<"Grade:D";
     else
     cout<<"Grade:F";
-    
+    return 0;
 }
