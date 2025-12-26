@@ -1,0 +1,22 @@
+//Program to calculate attendance percentage and display message
+#include <iostream>
+using namespace std;
+int main(){
+    const int totaldays=32;
+    int days;
+    float percentage;
+    cout<<"Enter your presence days: ";
+    cin>>days;
+    percentage=float(days)/totaldays*100;
+    cout<<"Attendance percentage: "<<percentage<<endl;
+    if(percentage>=85.00&&percentage<=100){
+    cout<<"Excellent"<<endl;
+    }
+    else if(percentage>=75.00){
+        cout<<"Satisfactory"<<endl;
+    }
+    else{
+        cout<<"Warning"<<endl;
+    }
+    return 0;
+}
